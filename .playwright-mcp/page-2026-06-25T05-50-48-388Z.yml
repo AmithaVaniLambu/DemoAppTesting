@@ -1,0 +1,198 @@
+- generic [ref=e3]:
+  - link "View source on Github":
+    - /url: https://github.com/jeffersonRibeiro/react-shopping-cart
+    - img [ref=e9] [cursor=pointer]
+  - generic [ref=e13]:
+    - img "Jeremy Akeze - Doghouse IT Recruitment" [ref=e15]
+    - generic [ref=e16]:
+      - heading "Work in the Netherlands" [level=4] [ref=e17]: Work in the Netherlands
+      - paragraph [ref=e19]:
+        - text: Hi! I'm Jeremy Akeze from Doghouse IT Recruitment and I'm looking for skilled Software Engineers like you. If you wish to move abroad,
+        - link "follow me on Linkedin." [ref=e20] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/jeremy-akeze-9542b396/
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - heading "Sizes:" [level=4] [ref=e24]
+        - generic [ref=e26] [cursor=pointer]:
+          - checkbox "XS" [ref=e27]
+          - generic [ref=e28]: XS
+        - generic [ref=e30] [cursor=pointer]:
+          - checkbox "S" [ref=e31]
+          - generic [ref=e32]: S
+        - generic [ref=e34] [cursor=pointer]:
+          - checkbox "M" [ref=e35]
+          - generic [ref=e36]: M
+        - generic [ref=e38] [cursor=pointer]:
+          - checkbox "ML" [ref=e39]
+          - generic [ref=e40]: ML
+        - generic [ref=e42] [cursor=pointer]:
+          - checkbox "L" [ref=e43]
+          - generic [ref=e44]: L
+        - generic [ref=e46] [cursor=pointer]:
+          - checkbox "XL" [ref=e47]
+          - generic [ref=e48]: XL
+        - generic [ref=e50] [cursor=pointer]:
+          - checkbox "XXL" [ref=e51]
+          - generic [ref=e52]: XXL
+      - generic [ref=e53]:
+        - paragraph [ref=e54]: Leave a star on Github if this repository was useful :)
+        - link "Star jeffersonRibeiro/react-shopping-cart on GitHub" [ref=e55] [cursor=pointer]:
+          - /url: https://github.com/jeffersonRibeiro/react-shopping-cart
+          - text: Star
+    - main [ref=e56]:
+      - main [ref=e57]:
+        - paragraph [ref=e58]: 16 Product(s) found
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - generic [ref=e65]: Free shipping
+          - paragraph [ref=e67]: Cropped Stay Groovy off white
+          - generic [ref=e68]:
+            - paragraph [ref=e69]: $10.90
+            - paragraph [ref=e70]:
+              - generic [ref=e71]: or 9 x
+              - generic [ref=e72]: $1.21
+          - button "Add to cart" [ref=e73] [cursor=pointer]
+        - generic [ref=e74]:
+          - generic [ref=e75]: Free shipping
+          - paragraph [ref=e77]: Basic Cactus White T-shirt
+          - generic [ref=e78]:
+            - paragraph [ref=e79]: $13.25
+            - paragraph [ref=e80]:
+              - generic [ref=e81]: or 3 x
+              - generic [ref=e82]: $4.42
+          - button "Add to cart" [ref=e83] [cursor=pointer]
+        - generic [ref=e84]:
+          - paragraph [ref=e86]: Skater Black Sweatshirt
+          - generic [ref=e87]:
+            - paragraph [ref=e88]: $25.90
+            - paragraph [ref=e89]:
+              - generic [ref=e90]: or 12 x
+              - generic [ref=e91]: $2.16
+          - button "Add to cart" [ref=e92] [cursor=pointer]
+        - generic [ref=e93]:
+          - generic [ref=e94]: Free shipping
+          - paragraph [ref=e96]: Black Tule Oversized
+          - generic [ref=e97]:
+            - paragraph [ref=e98]: $29.45
+            - paragraph [ref=e99]:
+              - generic [ref=e100]: or 5 x
+              - generic [ref=e101]: $5.89
+          - button "Add to cart" [ref=e102] [cursor=pointer]
+        - generic [ref=e103]:
+          - generic [ref=e104]: Free shipping
+          - paragraph [ref=e106]: Black Batman T-shirt
+          - generic [ref=e107]:
+            - paragraph [ref=e108]: $10.90
+            - paragraph [ref=e109]:
+              - generic [ref=e110]: or 9 x
+              - generic [ref=e111]: $1.21
+          - button "Add to cart" [ref=e112] [cursor=pointer]
+        - generic [ref=e113]:
+          - generic [ref=e114]: Free shipping
+          - paragraph [ref=e116]: Blue T-Shirt
+          - generic [ref=e117]:
+            - paragraph [ref=e118]: $9.00
+            - paragraph [ref=e119]:
+              - generic [ref=e120]: or 3 x
+              - generic [ref=e121]: $3.00
+          - button "Add to cart" [ref=e122] [cursor=pointer]
+        - generic [ref=e123]:
+          - generic [ref=e124]: Free shipping
+          - paragraph [ref=e126]: Loose Black T-shirt
+          - generic [ref=e127]:
+            - paragraph [ref=e128]: $14.00
+            - paragraph [ref=e129]:
+              - generic [ref=e130]: or 5 x
+              - generic [ref=e131]: $2.80
+          - button "Add to cart" [ref=e132] [cursor=pointer]
+        - generic [ref=e133]:
+          - generic [ref=e134]: Free shipping
+          - paragraph [ref=e136]: Ringer Hall Pass
+          - generic [ref=e137]:
+            - paragraph [ref=e138]: $10.90
+            - paragraph [ref=e139]:
+              - generic [ref=e140]: or 9 x
+              - generic [ref=e141]: $1.21
+          - button "Add to cart" [ref=e142] [cursor=pointer]
+        - generic [ref=e143]:
+          - generic [ref=e144]: Free shipping
+          - paragraph [ref=e146]: Grey T-shirt
+          - generic [ref=e147]:
+            - paragraph [ref=e148]: $14.90
+            - paragraph [ref=e149]:
+              - generic [ref=e150]: or 7 x
+              - generic [ref=e151]: $2.13
+          - button "Add to cart" [ref=e152] [cursor=pointer]
+        - generic [ref=e153]:
+          - generic [ref=e154]: Free shipping
+          - paragraph [ref=e156]: Black T-shirt with white stripes
+          - generic [ref=e157]:
+            - paragraph [ref=e158]: $14.90
+            - paragraph [ref=e159]:
+              - generic [ref=e160]: or 7 x
+              - generic [ref=e161]: $2.13
+          - button "Add to cart" [ref=e162] [cursor=pointer]
+        - generic [ref=e163]:
+          - paragraph [ref=e165]: Turtles Ninja T-shirt
+          - generic [ref=e166]:
+            - paragraph [ref=e167]: $10.90
+            - paragraph [ref=e168]:
+              - generic [ref=e169]: or 9 x
+              - generic [ref=e170]: $1.21
+          - button "Add to cart" [ref=e171] [cursor=pointer]
+        - generic [ref=e172]:
+          - generic [ref=e173]: Free shipping
+          - paragraph [ref=e175]: Slim black T-shirt
+          - paragraph [ref=e177]: $49.90
+          - button "Add to cart" [ref=e178] [cursor=pointer]
+        - generic [ref=e179]:
+          - generic [ref=e180]: Free shipping
+          - paragraph [ref=e182]: Blue Sweatshirt
+          - generic [ref=e183]:
+            - paragraph [ref=e184]: $22.50
+            - paragraph [ref=e185]:
+              - generic [ref=e186]: or 4 x
+              - generic [ref=e187]: $5.63
+          - button "Add to cart" [ref=e188] [cursor=pointer]
+        - generic [ref=e189]:
+          - paragraph [ref=e191]: White T-shirt Gucci
+          - generic [ref=e192]:
+            - paragraph [ref=e193]: $18.70
+            - paragraph [ref=e194]:
+              - generic [ref=e195]: or 4 x
+              - generic [ref=e196]: $4.67
+          - button "Add to cart" [ref=e197] [cursor=pointer]
+        - generic [ref=e198]:
+          - generic [ref=e199]: Free shipping
+          - paragraph [ref=e201]: Tropical Wine T-shirt
+          - generic [ref=e202]:
+            - paragraph [ref=e203]: $134.90
+            - paragraph [ref=e204]:
+              - generic [ref=e205]: or 5 x
+              - generic [ref=e206]: $26.98
+          - button "Add to cart" [ref=e207] [cursor=pointer]
+        - generic [ref=e208]:
+          - generic [ref=e209]: Free shipping
+          - paragraph [ref=e211]: Marine Blue T-shirt
+          - generic [ref=e212]:
+            - paragraph [ref=e213]: $49.00
+            - paragraph [ref=e214]:
+              - generic [ref=e215]: or 9 x
+              - generic [ref=e216]: $5.44
+          - button "Add to cart" [ref=e217] [cursor=pointer]
+  - generic [ref=e59]:
+    - button "X" [ref=e218] [cursor=pointer]
+    - generic [ref=e219]:
+      - generic [ref=e220]:
+        - generic [ref=e222]: "0"
+        - text: Cart
+      - paragraph [ref=e224]:
+        - text: Add some products in the cart
+        - text: :)
+      - generic [ref=e225]:
+        - paragraph [ref=e226]: SUBTOTAL
+        - generic [ref=e227]:
+          - paragraph [ref=e228]: $ 0.00
+          - paragraph
+        - button "Checkout" [active] [ref=e229] [cursor=pointer]
