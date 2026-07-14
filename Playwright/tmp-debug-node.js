@@ -1,0 +1,25 @@
+const { chromium } = require('@playwright/test');
+(async () => {
+  const browser = await chromium.launch({ headless: true });
+  const page = await browser.newPage();
+  await page.goto('https://react-shopping-cart-67954.firebaseapp.com/', { waitUntil: 'domcontentloaded' });
+  await page.waitForLoadState('load', { timeout: 20000 }).catch(() => {});
+  const addButton = page.locator('button').filter({ hasText: 'Add to cart' }).first();
+  await addButton.click();
+  const cartButton = page.getByText(/^Cart$/).first();
+  await cartButton.waitFor({ state: 'visible', timeout: 10000 });
+  await cartButton.click();
+  const qty = page.getByText(/Quantity:/).first();
+  await qty.waitFor({ state: 'visible', timeout: 10000 });
+  console.log('initial qty', await qty.textContent());
+  const plus = page.getByRole('button', { name: '+' }).first();
+  const minus = page.getByRole('button', { name: '-' }).first();
+  await plus.click();
+  console.log('after plus', await qty.textContent());
+  await minus.click();
+  console.log('after minus', await qty.textContent());
+  const remove = page.getByRole('button', { name: /remove/i }).first();
+  await remove.click();
+  console.log('after remove', await page.locator('body').textContent());
+  await browser.close();
+})();

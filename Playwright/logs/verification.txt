@@ -1,0 +1,1 @@
+Updated the Scenario 1.3 Playwright test and page object to use the actual cart drawer controls observed in the live UI snapshot. The previous implementation failed because the spec itself was malformed and the locators were too broad and not anchored to the visible cart controls.

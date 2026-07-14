@@ -1,0 +1,1 @@
+The test code is updated and the page object now targets the visible cart controls from the live UI snapshot.

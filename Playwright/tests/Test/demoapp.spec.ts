@@ -11,8 +11,9 @@ test('Select products with price $14.90', async ({ page }) => {
   await shop.page.waitForLoadState('networkidle');
   await shop.selectProductsByPrice(testData.demoapp.price);
   
-const expectedItemlist = selectedproducts;
+const expectedItemlist = testData.selectedproducts;
 await takeScreenshot(page, 'cartPage');
 await shop.VerifyCartitembyNameandTotalCartValue(expectedItemlist);
 
 });
+
